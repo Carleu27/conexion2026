@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homepage | Conexión 2026</title>
+    <meta name="description" content="Conexión 2026: un encuentro para descubrir nuevas ideas y conectar personas. 15 de noviembre, Buenos Aires. Comprá tus entradas.">
     <link rel="icon" type="logo/png" href="img/logo2.png">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
@@ -16,7 +17,7 @@
         <!-- ENCABEZADO -->
         <header>
             
-            <input type="checkbox" id="menu-toggle">
+            <input type="checkbox" id="menu-toggle" aria-label="Abrir menú">
             <label for="menu-toggle" class="menu-icon">
                 <i class="fa-solid fa-bars"></i>
             </label>
@@ -40,6 +41,7 @@
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="entrada.html">Entradas</a></li>
                     <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="entrada.html#carrito" aria-label="Ver carrito">🛒 <span id="contador-carrito">0</span></a></li>
                 </ul>
             </nav>
         </header>
@@ -96,7 +98,7 @@
                     <p>
                         Conexión 2026 es un evento ficticio creado para
                         practicar el desarrollo de una página web utilizando
-                        HTML y CSS.
+                        HTML, CSS y JaveScript.
                     </p>
                     <p>
                         Un espacio pensado para compartir ideas, experiencias y nuevas formas de conectar.
@@ -105,6 +107,26 @@
                     <a href="contacto.html" class="link-contacto">¿Tenés alguna consulta? Contactanos →</a>
                 </div>
             </section>
+
+            <section class="resenas">
+                <h2>Qué dicen los asistentes</h2>
+                <div class="resenas-grid">
+                    <article class="resena">
+                        <p>“Una experiencia increíble, conocí gente genial.”</p>
+                        <strong>Lucía M.</strong>
+                    </article>
+                    <article class="resena">
+                        <p>“Muy bien organizado. Ya quiero la próxima edición.”</p>
+                        <strong>Martín R.</strong>
+                    </article>
+                    <article class="resena">
+                        <p>“La entrada VIP vale cada peso.”</p>
+                        <strong>Sofía G.</strong>
+                    </article>
+                </div>
+            </section>
+
+            
         </main>
 
         <!-- PIE DE PÁGINA -->
@@ -125,6 +147,9 @@
             </div>
         </footer>
     </div>
+
+    <script src="js/script.js"></script>
+  
 </body>
 
 </html>
