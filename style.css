@@ -358,6 +358,12 @@ header {
     margin-bottom: 15px;
 }
 
+.entrada h2 {
+    color: #172033;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 15px;
+}
+
 .intro {
     color: #566173;
     margin-bottom: 45px;
@@ -634,6 +640,129 @@ footer .redes a:hover{
 
 }
 
+/* ===== MERCH Y CARRITO ===== */
+.merch,
+.carrito {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 7%;
+    text-align: center;
+}
+.merch h2,
+.carrito h2 {
+    color: #172033;
+    margin-bottom: 30px;
+}
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.card {
+    flex: 1 1 220px;
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    background-color: #f5f6f8;
+    border: 1px solid #e1e4e8;
+    border-radius: 10px;
+}
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    padding: 8px;
+    background: white;
+    border-radius: 6px;
+}
+.card h3 {
+    flex-grow: 1;
+    font-size: 0.95rem;
+    color: #172033;
+}
+.card .precio {
+    font-size: 1.3rem;
+    margin-bottom: 0;
+}
+.card button,
+.carrito button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #172a46;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.card button:hover,
+.carrito button:hover {
+    opacity: 0.85;
+}
+.carrito {
+    text-align: left;
+}
+.carrito-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e1e4e8;
+}
+.carrito-nombre {
+    flex: 1 1 200px;
+}
+.total {
+    margin: 20px 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* ===== RESEÑAS (GRID) ===== */
+.resenas {
+    padding: 60px 7%;
+    text-align: center;
+    background-color: #f4f6f8;
+}
+.resenas h2 {
+    margin-bottom: 30px;
+    color: #172033;
+}
+.resenas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.resena {
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(11, 31, 58, 0.06);
+    text-align: left;
+}
+.resena strong {
+    display: block;
+    margin-top: 12px;
+    color: #123A78;
+}
+
+/* ===== ACCESIBILIDAD: foco visible ===== */
+a:focus-visible,
+button:focus-visible,
+.menu-icon:focus-visible,
+#menu-toggle:focus-visible + .menu-icon {
+    outline: 3px solid #6C63FF;
+    outline-offset: 2px;
+}
+
+
+
 /* ===========================
    RESPONSIVE 
 ============================== */
@@ -701,8 +830,17 @@ footer .redes a:hover{
     }
 
 
-    #menu-toggle:checked ~ .menu {
+  /*  #menu-toggle:checked ~ .menu {
         display: block;
+    }
+    
+    */
+    #menu-toggle {
+        display: block;
+        position: absolute;
+        opacity: 0;
+        width: 1px;
+        height: 1px;
     }
 
 
@@ -816,6 +954,10 @@ footer .redes a:hover{
 
 
     .entrada h1 {
+        font-size: 2.1rem;
+    }
+
+    .entrada h2 {
         font-size: 2.1rem;
     }
 
