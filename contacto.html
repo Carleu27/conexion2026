@@ -1,10 +1,11 @@
-<!DOCTYPE html>
+(<!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto | Conexión 2026</title>
+    <meta name="description" content="Contactate con Conexión 2026: consultas sobre entradas, ubicación y el evento.">
     <link rel="icon" type="logo/png" href="img/logo2.png">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -40,6 +41,7 @@
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="entrada.html">Entradas</a></li>
                     <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="entrada.html#carrito" aria-label="Ver carrito">🛒 <span id="contador-carrito">0</span></a></li>
                 </ul>
             </nav>
         </header>
@@ -114,7 +116,7 @@
 
                         <div class="field">
                             <label for="messageText">Mensaje</label>
-                            <textarea id="messageText" placeholder="Escribí tu consulta..." required></textarea>
+                            <textarea id="messageText" name="message" placeholder="Escribí tu consulta..." required></textarea>
                         </div>
 
                         <button class="submit" type="submit">ENVIAR CONSULTA</button>
@@ -146,6 +148,8 @@
         </footer>
 
     </div>
+
+    <script src="js/script.js"></script>
 
 </body>
 
