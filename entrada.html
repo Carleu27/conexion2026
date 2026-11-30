@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Entradas | Conexión 2026</title>
+    <meta name="description" content="Comprá tus entradas para Conexión 2026: General y VIP. 15 de noviembre, Buenos Aires.">
     <link rel="icon" type="logo/png" href="img/logo2.png">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -58,6 +59,10 @@
                         </a>
                     </li>
 
+                    <li>
+                        <a href="entrada.html#carrito" aria-label="Ver carrito">🛒 <span id="contador-carrito">0</span></a>
+                    </li>
+
                 </ul>
 
             </nav>
@@ -71,7 +76,7 @@
         <main class="main">
             <!-- BANNER -->
             <section class="banner">
-                <p class="banner-etiqueta">CONEXIÓN 2026<p>
+                <p class="banner-etiqueta">CONEXIÓN 2026</p>
                 <h1>Viví la experiencia</h1>
                 <p class="banner-descripcion">
                     Un encuentro para descubrir nuevas ideas,
@@ -105,9 +110,9 @@
 
             <section class="entrada">
 
-                <h1>
+                <h2>
                     Conexión 2026
-                </h1>
+                </h2>
 
                 <p class="intro">
                     15 de Noviembre del 2026 a las 20:00 hs.
@@ -135,21 +140,14 @@
                         <p class="precio">
                             $15.000
                         </p>
-
-
-                        <form>
-
-                            <label for="general">
-                                Cantidad
-                            </label>
-
+                        
+                        <form class="form-entrada" data-id="entrada-general" data-title="Entrada General" data-price="15000">
+                            <label for="general">Cantidad</label>
                             <input type="number" id="general" name="general" min="1" value="1">
-
-                            <button type="submit">
-                                Comprar
-                            </button>
-
+                            <button type="submit">Añadir al carrito</button>
                         </form>
+
+                        
 
                     </article>
 
@@ -171,25 +169,33 @@
                             $25.000
                         </p>
 
-
-                        <form>
-
-                            <label for="vip">
-                                Cantidad
-                            </label>
-
+                        <form class="form-entrada" data-id="entrada-vip" data-title="Entrada VIP" data-price="25000">
+                            
+                            <label for="vip">Cantidad</label>
                             <input type="number" id="vip" name="vip" min="1" value="1">
-
-                            <button type="submit">
-                                Comprar
-                            </button>
-
+                            <button type="submit">Añadir al carrito</button>
+                        
                         </form>
 
                     </article>
 
                 </div>
 
+            </section>
+
+
+
+            <section class="merch">
+                <h2>Merchandising oficial</h2>
+                <div id="productos-container" class="productos"></div>
+            </section>
+            
+            <section class="carrito" id="carrito">
+                <h2>Tu carrito</h2>
+                <div id="carrito-container"></div>
+                <p class="total">Total: $<span id="total-carrito">0</span></p>
+                <button id="btn-comprar" type="button">Simular compra</button>
+                <button id="btn-vaciar" type="button">Vaciar carrito</button>
             </section>
 
         </main>
@@ -206,6 +212,8 @@
 
         </footer>
     </div>
+
+    <script src="js/script.js"></script>
 
 </body>
 
