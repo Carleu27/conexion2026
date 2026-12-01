@@ -830,11 +830,11 @@ button:focus-visible,
     }
 
 
-  /*  #menu-toggle:checked ~ .menu {
+    #menu-toggle:checked ~ .menu {
         display: block;
     }
     
-    */
+    
     #menu-toggle {
         display: block;
         position: absolute;
