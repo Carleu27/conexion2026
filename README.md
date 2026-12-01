@@ -4,14 +4,9 @@
 ## 📌 Descripción del proyecto
 
 
-Este proyecto corresponde a la *primera entrega de un proyecto Front-End realizado para Talento Lab*.
+El proyecto Front-End realizado para **Talento Lab**. Es un sitio web para un evento ficticio denominado **Conexion 2026**, donde el usuario puede consultar información del evento, comprar entradas y merchandising mediante un carrito de compras, y enviar una consulta a través de un formulario de contacto.
 
-En esta etapa se desarrolló una página web para un evento ficticio denominado **Conexion 2026**, utilizando HTML y CSS, donde el usuario puede consultar información del evento, conocer las entradas disponibles y enviar una consulta mediante un formulario de contacto.
-
-EL sitio incluye una página de inicio, una sección de entradas y una página de contacto con un formulario integrado con Formspree.
-
-En esta primera entrega se centra en la **estructura, diseño y maquetación del sitio web**. En una segunda etapa se incorporará **JavaScript** para agregar funcionalidades e interacción a la página.
-
+El proyecto comenzó en una primera entrega con HTML y CSS estructura, diseño y maquetación) y en esta entrega final se incorporó **Javascript** para sumar interacción, consumo de una API y carrito de compras.
 
 ## 🌐 Proyecto publicado
 
@@ -22,75 +17,85 @@ El proyecto fue publicado utilizando *Vercel* para facilitar la visualización d
 
 ## 🖥️ Secciones del sitio
 
+- **Inicio:** presentación del evento, información principal, fecha, horario, ubicación y reseñas de asistentes.
+- **Entradas:** entradas General y VIP, merchandising oficial cargado desde una API y carrito de compras.
+- **Contacto:** información de contacto, formulario con validación y mapa de ubicación.
 
-El sitio cuenta con un menú de navegación que permite acceder a las secciones principales: 
+## ⚙️ Funcionalidades con JavaScript
 
+- **Consumo de API REST:** el merchandising se obtiene con `fetch` desde [Fake Store API](https://fakestoreapi.com/) usando `async/await`, con manejo de errores (`response.ok` y `try/catch`).
+- **Renderizado dinámico:** los productos se muestran en tarjetas con imagen, título y precio.
+- **Carrito de compras:**
+  - Agregar entradas y productos.
+  - Contador dinámico en el menú.
+  - Lista con cantidad, precio, subtotal y total.
+  - Editar cantidades y eliminar productos.
+  - Simulación de compra y vaciado del carrito.
+  - Persistencia con `localStorage`: el carrito se mantiene al recargar o cambiar de página.
+- **Formulario de contacto:** validación de campos requeridos y de formato de email, envío a Formspree con `fetch` y mensaje de confirmación.
 
-- **Inicio:** presentación del evento, información principal, fecha, horario y ubicación.
-- **Entradas:** información del evento y tipos de entradas disponibles.
-- **Contacto:** formulario para que el usuario pueda enviar una consulta.
+> Los precios del merchandising son una simulación: el precio en USD de la API se multiplica por 1000 para mostrarlo en pesos.
 
-Se incorporaron botones y enlace internos para facilitar el recorrido entre las diferentes páginas.
+## 📩 Formulario de contacto (Formspree)
 
+El formulario permite ingresar nombre, email, asunto y mensaje. Los datos se envían con método `POST` a **Formspree**, lo que permite recibir las consultas sin desarrollar un backend.
 
-## 📝 Formulario de contacto
+## ♿ Accesibilidad y SEO
 
+- Estructura semántica (`header`, `nav`, `main`, `section`, `article`, `footer`).
+- Atributo `alt` en todas las imágenes.
+- `aria-label` en enlaces con íconos y botones del carrito.
+- Navegación por teclado con estilos de foco visibles.
+- Metaetiqueta `description` en cada página y encabezados con jerarquía lógica.
 
-Se creó un formulario de contacto que permite ingresar:
+## 📱 Diseño responsive
 
-
-- Nombre
-- Email
-- Asunto
-- Mensaje
-
-
-Para la estructura del formulario se utilizaron etiquetas HTML como `label`, `input` y `textarea`.
-
-
-También se incorporaron atributos como `required` para realizar validaciones básicas directamente desde el navegador.
-
-
-## 📩 Configuración de Formspree
-
-
-Para permitir el envío de los datos del formulario se utilizó **Formspree**.
-
-
-Se creó un formulario en la plataforma y se agregó la URL proporcionada por Formspree en el atributo `action` del formulario HTML.
-
-
-También se utilizó el método `POST` para realizar el envío de los datos.
-
-
+- **Flexbox:** tarjetas de entradas y productos.
+- **Grid:** reseñas y sección de contacto.
+- **Media Queries:** adaptación a distintos tamaños de pantalla, con menú hamburguesa en móvil.
 
 ## 🎨 Tecnologías utilizadas
 
 - HTML5
-- CSS3
+- CSS3 (Flexbox, Grid, Media Queries)
+- JavaScript (Fetch API, async/await, DOM, localStorage)
 
-## Recusos utilizados
+## 🧰 Recursos utilizados
 
-- Google Fonts - tipografía Roboto
-- Font Awesome - íconos de rede sociales y menu
-- Formspree - formulario de contacto
-- Vercel - publicación del proyecto
+- Google Fonts: tipografía Roboto
+- Font Awesome: íconos de redes sociales y menú
+- Formspree: formulario de contacto
+- Fake Store API: productos del merchandising
+- Vercel: publicación del proyecto
 
-**Formspree se utilizó para resolver el envío del formulario sin desarrollar un backend**
+## 📁 Estructura del proyecto
 
+```
+conexion2026/
+├── img/
+├── js/
+│   └── script.js
+├── contacto.html
+├── entrada.html
+├── index.html
+├── style.css
+└── README.md
+```
 
-## 📱 Diseño responsive
+## 🚀 Instrucciones de instalación
 
+1. Clonar el repositorio:
+   ```
+   git clone https://github.com/Carleu27/conexion2026.git
+   ```
+2. Abrir la carpeta del proyecto.
+3. Abrir `index.html` en el navegador (o usar la extensión Live Server de VS Code).
 
-Se utilizaron reglas @media en CSS para adaptar la visualización del sitio a diferentes tamaños de pantalla, permitiendo una mejor experiencia tanto en computadoras como en dispositivos móviles.
-
-
+No requiere instalar dependencias. Para que cargue la API se necesita conexión a internet.
 
 ## 👩‍💻 Autora
 
-
 **Carmen Leonela Lamas**
-
 
 Proyecto realizado como práctica de Front-End para **Talento Lab**.
 
